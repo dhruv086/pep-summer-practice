@@ -1,0 +1,120 @@
+# Node modules
+node_modules/
+
+# additonal files
+next.txt
+steps.txt
+ML/models/gpt2/*.bin
+ML/models/gpt2/*.safetensors
+ML/models/*.safetensors
+!ML/models/gpt2/.gitkeep
+
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# ML related
+ML/syntax_env/
+ML.egg-info/
+
+# Dependency directories
+jspm_packages/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Next.js
+.next/
+
+# Nuxt.js
+.nuxt/
+
+# Vite
+.vite/
+
+# Parcel
+.cache/
+
+# React Native
+.expo/
+.expo-shared/
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Optional npm cache directory
+.npm/
+
+# IDE and editor folders/files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+
+# Firebase functions
+functions/lib/
+functions/node_modules/
+
+# Local MongoDB database (if dumped to disk)
+dump/
+
+# JetBrains
+*.iml
+*.iws
+*.ipr
+out/
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.class
+
+# Others
+*.swp
+*.swo
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Test / coverage caches
+.pytest_cache/
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+backend_documentation.md
+battle_controller_docs.md
+redis_architecture_walkthrough.md
